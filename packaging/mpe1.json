@@ -1,0 +1,26 @@
+{
+  "name": "HNBTecaj",
+  "id": "2186a356-0f11-4e01-ab8a-406948111ae5",
+  "version": [1, 1, 1, 999],
+  "author": "cane; clean-room MediaPortal 1.39 rebuild by gheitmann",
+  "homepage": "https://github.com/gheitmann/HNBTecaj",
+  "forum_page": "https://forum.team-mediaportal.com/",
+  "description": "Croatian National Bank (HNB) exchange rates for MediaPortal 1.39",
+  "release_date": "2026-12-21T00:00:00",
+  "files": [
+    {"local": "bin/Release/HNBTecaj.dll", "dest": "%Plugins%\\Windows\\HNBTecaj.dll"},
+    {"local": "skin/Titan/HNBTecaj.xml", "dest": "%Skin%\\Titan\\HNBTecaj.xml"},
+    {"local": "skin/Titan/Media/HNBTecaj/HNBTecajAUS.png", "dest": "%Skin%\\Titan\\Media\\HNBTecaj\\HNBTecajAUS.png"},
+    {"local": "skin/Titan/Media/HNBTecaj/HNBTecajCAD.png", "dest": "%Skin%\\Titan\\Media\\HNBTecaj\\HNBTecajCAD.png"},
+    {"local": "skin/Titan/Media/HNBTecaj/HNBTecajCHF.png", "dest": "%Skin%\\Titan\\Media\\HNBTecaj\\HNBTecajCHF.png"},
+    {"local": "skin/Titan/Media/HNBTecaj/HNBTecajCZK.png", "dest": "%Skin%\\Titan\\Media\\HNBTecaj\\HNBTecajCZK.png"},
+    {"local": "skin/Titan/Media/HNBTecaj/HNBTecajDKK.png", "dest": "%Skin%\\Titan\\Media\\HNBTecaj\\HNBTecajDKK.png"},
+    {"local": "skin/Titan/Media/HNBTecaj/HNBTecajGBP.png", "dest": "%Skin%\\Titan\\Media\\HNBTecaj\\HNBTecajGBP.png"},
+    {"local": "skin/Titan/Media/HNBTecaj/HNBTecajHUF.png", "dest": "%Skin%\\Titan\\Media\\HNBTecaj\\HNBTecajHUF.png"},
+    {"local": "skin/Titan/Media/HNBTecaj/HNBTecajJPY.png", "dest": "%Skin%\\Titan\\Media\\HNBTecaj\\HNBTecajJPY.png"},
+    {"local": "skin/Titan/Media/HNBTecaj/HNBTecajNOK.png", "dest": "%Skin%\\Titan\\Media\\HNBTecaj\\HNBTecajNOK.png"},
+    {"local": "skin/Titan/Media/HNBTecaj/HNBTecajPLN.png", "dest": "%Skin%\\Titan\\Media\\HNBTecaj\\HNBTecajPLN.png"},
+    {"local": "skin/Titan/Media/HNBTecaj/HNBTecajSEK.png", "dest": "%Skin%\\Titan\\Media\\HNBTecaj\\HNBTecajSEK.png"},
+    {"local": "skin/Titan/Media/HNBTecaj/HNBTecajUSD.png", "dest": "%Skin%\\Titan\\Media\\HNBTecaj\\HNBTecajUSD.png"}
+  ]
+}

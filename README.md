@@ -1,5 +1,13 @@
 # HNBTecaj 1.1.1.999 for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/plugins/news-a-info/info/hnbtecaj
+- Original author(s): cane
+- Licence: GNU General Public License (per the original extension listing).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Clean-room 1.39 rebuild of the HNBTecaj Croatian National Bank exchange rate plugin (author cane, version 1.1.1). No original plugin source was available; the rebuild uses the current HNB public EUR exchange-rate API (`https://api.hnb.hr/tecajn-eur/v3`) and a new 1920x1080 Titan skin that reuses the original package's currency flag images.
 
 ## Status
